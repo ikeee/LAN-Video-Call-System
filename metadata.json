@@ -1,0 +1,8 @@
+{
+  "name": "LAN Video Call System",
+  "description": "A WebRTC-based video calling system designed for teachers to monitor classrooms over a local area network. Features include real-time video, automatic call answering for classrooms, and mute controls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
